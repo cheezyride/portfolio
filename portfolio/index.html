@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Multidisciplinary music creative — Artist, Producer, Mixing & Mastering Engineer, Songwriter">
+    <title>jessy</title>
+    <link rel="shortcut icon" href="images/favicon.ico" type="image/x-icon>
+    <script>if('scrollRestoration'in history)history.scrollRestoration='manual';window.scrollTo(0,0);</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/hero-override.css">
+    <link rel="stylesheet" href="css/dark-theme.css">
+    <link rel="stylesheet" href="css/discography.css">
+  </head>
+<body>
+  <div class="page-wrap">
+    <!-- Navigation -->
+    <nav class="nav" aria-label="Main">
+      <a href="#hero" class="nav__logo" data-nav>jessy</a>
+      <ul class="nav__links">
+        <li><a href="#about" data-nav>about</a></li>
+        <li><a href="#work" data-nav>work</a></li>
+        <li><a href="#services" data-nav>services</a></li>
+        <li><a href="#process" data-nav>process</a></li>
+        <li><a href="#contact" data-nav>contact</a></li>
+      </ul>
+      <button class="nav__toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+
+    <!-- Hero -->
+    <header class="hero" id="hero">
+      <div class="hero__bg" aria-hidden="true"></div>
+      <div class="hero__content">
+        <p class="hero__label" data-animate="fade-up">Multidisciplinary Music Creative</p>
+        <h1 class="hero__title" data-animate="fade-up" data-delay="1">
+          <span class="hero__title-line">Sound</span>
+          <span class="hero__title-line hero__title-line--accent">shapes</span>
+          <span class="hero__title-line">feeling.</span>
+        </h1>
+        <p class="hero__tagline" data-animate="fade-up" data-delay="2">Artist · Producer · Mixing · Mastering · Songwriter</p>
+        <div class="hero__actions" data-animate="fade-up" data-delay="3">
+          <a href="#work" class="btn btn--primary" data-nav>Explore work</a>
+          <button type="button" class="btn btn--cta" data-open-modal="contact-modal">Work With Me</button>
+        </div>
+      </div>
+      <div class="hero__scroll" data-animate="fade" data-delay="4" aria-hidden="true">
+        <span>Scroll</span>
+        <div class="hero__scroll-line"></div>
+      </div>
+    </header>
+
+    <!-- About -->
+    <section class="section about" id="about">
+      <div class="container">
+        <div class="about__grid">
+          <div class="about__visual" data-animate="parallax">
+            <div class="about__image-wrap">
+              <div class="about__image-placeholder"></div>
+            </div>
+          </div>
+          <div class="about__copy">
+            <span class="section__label" data-animate="fade-up">About</span>
+            <h2 class="section__title" data-animate="fade-up" data-delay="1">I don’t just make music, I build worlds around it.</h2>
+            <div class="about__text" data-animate="fade-up" data-delay="2">
+              <p>Every project starts with a feeling. Whether I’m producing, mixing, mastering, or writing — the goal is the same: to turn that feeling into something you can hear and hold.</p>
+              <p>I work across genres and roles because the craft is connected. The same ear that shapes a lyric shapes a mix; the same instinct that drives a melody drives a master.</p>
+              <p>This space is a snapshot of that work: selected pieces, how I work, and how we might work together.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Selected Works / Discography -->
+    <section class="section work" id="work">
+      <div class="container">
+        <span class="section__label" data-animate="fade-up">Selected Works</span>
+        <h2 class="section__title section__title--center" data-animate="fade-up" data-delay="1">Discography</h2>
+        <div class="disco-filters" role="group" aria-label="Filter by role">
+          <button class="disco-filter is-active" type="button" data-role="written">Written</button>
+          <button class="disco-filter" type="button" data-role="production">Music Production</button>
+          <button class="disco-filter" type="button" data-role="mixing">Mixing</button>
+          <button class="disco-filter" type="button" data-role="mastering">Mastering</button>
+        </div>
+        <div class="disco-list" id="disco-list"></div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section services" id="services">
+      <div class="container">
+        <span class="section__label" data-animate="fade-up">What I offer</span>
+        <h2 class="section__title section__title--center" data-animate="fade-up" data-delay="1">Services</h2>
+        <ul class="services__grid">
+          <li class="services__card" data-animate="fade-up" data-delay="2">
+            <div class="services__icon" aria-hidden="true"></div>
+            <h3>Production</h3>
+            <p>From idea to full production: sound design, arrangement, and a finished track that carries your vision.</p>
+          </li>
+          <li class="services__card" data-animate="fade-up" data-delay="3">
+            <div class="services__icon" aria-hidden="true"></div>
+            <h3>Mixing</h3>
+            <p>Balance, depth, and clarity. Every element in its place, with space to breathe and hit hard where it matters.</p>
+          </li>
+          <li class="services__card" data-animate="fade-up" data-delay="4">
+            <div class="services__icon" aria-hidden="true"></div>
+            <h3>Mastering</h3>
+            <p>Final polish and consistency. Loudness, tone, and translation across systems so the record sounds right everywhere.</p>
+          </li>
+          <li class="services__card" data-animate="fade-up" data-delay="5">
+            <div class="services__icon" aria-hidden="true"></div>
+            <h3>Songwriting</h3>
+            <p>Lyrics, melody, and structure. Co-writing and toplining that serve the song and the artist.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Creative Process -->
+    <section class="section process" id="process">
+      <div class="container">
+        <span class="section__label" data-animate="fade-up">How I work</span>
+        <h2 class="section__title section__title--center" data-animate="fade-up" data-delay="1">Creative Process</h2>
+        <ol class="process__steps">
+          <li class="process__step" data-animate="fade-up" data-delay="2">
+            <span class="process__num"></span>
+            <h3>Listen first</h3>
+            <p>I start by absorbing the reference, the brief, and the emotion you’re after. No preset decisions,everything follows the material.</p>
+          </li>
+          <li class="process__step" data-animate="fade-up" data-delay="3">
+            <span class="process__num"></span>
+            <h3>Shape & structure</h3>
+            <p>Arrangement, balance, and movement. We build the map before we dig into details so the big picture stays clear.</p>
+          </li>
+          <li class="process__step" data-animate="fade-up" data-delay="4">
+            <span class="process__num"</span>
+            <h3>Detail & feel</h3>
+            <p>Processing, automation, and micro-decisions. This is where the track gets its character and consistency.</p>
+          </li>
+          <li class="process__step" data-animate="fade-up" data-delay="5">
+            <span class="process__num"></span>
+            <h3>Deliver & iterate</h3>
+            <p>Stems, revisions, and final deliverables. Clear communication and rounds until it feels right.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Contact / CTA -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="contact__inner" data-animate="fade-up">
+          <span class="section__label">Let’s work together</span>
+          <h2 class="contact__title">Ready to make something that moves?</h2>
+          <p class="contact__text">Whether it’s a full production, a mix, a master, or a song — I’d love to hear your project and see how we can bring it to life.</p>
+          <button type="button" class="btn btn--cta btn--large" data-open-modal="contact-modal">Start a Project</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__content">
+          <p class="footer__copy">© <span data-year></span> · Multidisciplinary Music Creative</p>
+          <div class="footer__links">
+            <a href="#" aria-label="Instagram">IG</a>
+            <a href="#" aria-label="SoundCloud">SC</a>
+            <a href="#" aria-label="Spotify">Spotify</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Work With Me / Contact Modal -->
+  <div class="modal" id="contact-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true">
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__dialog">
+      <button type="button" class="modal__close" aria-label="Close" data-close-modal>&times;</button>
+      <h2 class="modal__title" id="modal-title">Work With Me</h2>
+      <form class="modal__form" id="contact-form" data-contact-form>
+        <span class="modal__label">What do you need help with? <em>(select all that apply)</em></span>
+        <div class="modal__filter" role="group" aria-label="Services">
+          <label class="modal__filter-chip"><input type="checkbox" name="service" value="Songwriting"> Songwriting</label>
+          <label class="modal__filter-chip"><input type="checkbox" name="service" value="Music Production"> Music Production</label>
+          <label class="modal__filter-chip"><input type="checkbox" name="service" value="Mixing"> Mixing</label>
+          <label class="modal__filter-chip"><input type="checkbox" name="service" value="Mastering"> Mastering</label>
+          <label class="modal__filter-chip"><input type="checkbox" name="service" value="Recording"> Recording</label>
+        </div>
+        <span class="modal__filter-error" id="service-error" aria-live="polite"></span>
+        <div class="modal__fields-row">
+          <div class="modal__field">
+            <label class="modal__label" for="contact-name">Your name</label>
+            <input type="text" class="modal__input" id="contact-name" name="name" placeholder="Your name" required>
+          </div>
+          <div class="modal__field">
+            <label class="modal__label" for="contact-email">Your email (so I can reply)</label>
+            <input type="email" class="modal__input" id="contact-email" name="email" placeholder="your@email.com" required>
+          </div>
+        </div>
+        <div class="modal__textarea-wrap">
+          <label class="modal__label" for="contact-message">Tell me about your project or concern</label>
+          <textarea class="modal__textarea" id="contact-message" name="message" rows="5" placeholder="Describe the project, timeline, or what you’re looking for..." required></textarea>
+        </div>
+        <div class="modal__footer">
+          <div class="modal__email-block">
+            <p class="modal__email-note">Your message will be sent to:</p>
+            <p class="modal__email"><a href="mailto:jrzapanta29@gmail.com">jrzapanta29@gmail.com</a></p>
+          </div>
+          <button type="submit" class="btn btn--cta modal__submit">Send email</button>
+        </div>
+      </form>
+    </div>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script src="js/audio-player.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/contact-modal.js"></script>
+  <script src="js/discography.js"></script>
+</body>
+</html>

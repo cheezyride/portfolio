@@ -1,0 +1,269 @@
+/* ==========================================================================
+   Discography — Filter · Track Rows · Version Switch · Player Placeholder
+   Steel Blue & Amber theme
+   ========================================================================== */
+
+/* ── Role Filter Bar ── */
+.disco-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    justify-content: center;
+    margin-bottom: 3rem;
+  }
+  
+  .disco-filter {
+    padding: 0.5rem 1.4rem;
+    border-radius: 999px;
+    font-family: inherit;
+    font-size: 0.8125rem;
+    font-weight: 500;
+    letter-spacing: 0.05em;
+    color: rgba(200, 215, 255, 0.45);
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    cursor: pointer;
+    transition: color 0.22s ease, border-color 0.22s ease,
+                background 0.22s ease, box-shadow 0.22s ease, transform 0.18s ease;
+  }
+  
+  .disco-filter:hover {
+    color: #f0f4ff;
+    border-color: rgba(251, 146, 60, 0.35);
+    transform: translateY(-1px);
+  }
+  
+  .disco-filter.is-active {
+    background: linear-gradient(135deg, #c2631a 0%, #fb923c 100%);
+    color: #fff;
+    border-color: transparent;
+    box-shadow: 0 3px 14px rgba(251, 146, 60, 0.28);
+  }
+  
+  /* ── Track List ── */
+  .disco-list {
+    display: flex;
+    flex-direction: column;
+    transition: opacity 0.2s ease;
+  }
+  
+  .disco-list.is-fading {
+    opacity: 0;
+    pointer-events: none;
+  }
+  
+  /* ── Track Row ── */
+  .disco-track {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 2.5rem;
+    align-items: center;
+    padding: 1.75rem 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    opacity: 0;
+    transform: translateY(10px);
+    animation: track-in 0.4s ease forwards;
+  }
+  
+  .disco-track:first-child {
+    border-top: 1px solid rgba(255, 255, 255, 0.06);
+  }
+  
+  .disco-track:nth-child(1) { animation-delay: 0.04s; }
+  .disco-track:nth-child(2) { animation-delay: 0.10s; }
+  .disco-track:nth-child(3) { animation-delay: 0.16s; }
+  
+  @keyframes track-in {
+    to { opacity: 1; transform: translateY(0); }
+  }
+  
+  /* ── Track Meta (left) ── */
+  .disco-track__meta {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+  }
+  
+  .disco-track__header {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    margin-bottom: 0.3rem;
+  }
+  
+  .disco-track__num {
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: #fb923c;
+  }
+  
+  .disco-track__year {
+    font-size: 0.68rem;
+    color: rgba(200, 215, 255, 0.28);
+    letter-spacing: 0.1em;
+  }
+  
+  .disco-track__title {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 1.45rem;
+    font-weight: 600;
+    color: #f0f4ff;
+    margin: 0 0 0.3rem;
+    line-height: 1.2;
+  }
+  
+  .disco-track__desc {
+    font-size: 0.8125rem;
+    color: rgba(200, 215, 255, 0.42);
+    line-height: 1.55;
+    margin: 0;
+    max-width: 38ch;
+  }
+  
+  /* ── Player Side (right) ── */
+  .disco-track__player-wrap {
+    display: flex;
+    flex-direction: column;
+    gap: 0.65rem;
+  }
+  
+  /* ── Version Switch ── */
+  .disco-version-switch {
+    display: inline-flex;
+    align-self: flex-start;
+    gap: 0;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.09);
+    border-radius: 999px;
+    padding: 3px;
+  }
+  
+  .disco-version {
+    padding: 0.28rem 0.95rem;
+    border-radius: 999px;
+    font-family: inherit;
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+    color: rgba(200, 215, 255, 0.38);
+    background: none;
+    border: none;
+    cursor: pointer;
+    transition: background 0.2s ease, color 0.2s ease;
+  }
+  
+  .disco-version:hover {
+    color: rgba(200, 215, 255, 0.7);
+  }
+  
+  .disco-version.is-active {
+    background: rgba(251, 146, 60, 0.18);
+    color: #fb923c;
+  }
+  
+  /* ── Player Placeholder ── */
+  .disco-player {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 0.875rem 1.25rem;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.07);
+    border-radius: 12px;
+    width: 100%;
+    cursor: default;
+    transition: box-shadow 0.25s ease, border-color 0.25s ease, transform 0.22s ease;
+  }
+  
+  .disco-player:hover {
+    box-shadow: 0 8px 28px rgba(251, 146, 60, 0.1);
+    border-color: rgba(251, 146, 60, 0.15);
+    transform: translateY(-2px);
+  }
+  
+  .disco-player__btn {
+    flex-shrink: 0;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #c2631a 0%, #fb923c 100%);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+    transition: transform 0.18s ease, box-shadow 0.18s ease;
+  }
+  
+  .disco-player__btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 4px 18px rgba(251, 146, 60, 0.4);
+  }
+  
+  .disco-player__btn svg {
+    width: 13px;
+    height: 13px;
+    fill: #fff;
+    margin-left: 2px;
+  }
+  
+  /* Waveform bars */
+  .disco-player__waveform {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 30px;
+    gap: 0;
+  }
+  
+  .disco-player__waveform .bar {
+    width: 2.5px;
+    border-radius: 2px;
+    background: rgba(255, 255, 255, 0.1);
+    transition: background 0.25s ease;
+    flex-shrink: 0;
+  }
+  
+  .disco-player:hover .disco-player__waveform .bar {
+    background: rgba(251, 146, 60, 0.22);
+  }
+  
+  .disco-player__waveform .bar.is-played {
+    background: rgba(251, 146, 60, 0.55);
+  }
+  
+  .disco-player__time {
+    flex-shrink: 0;
+    font-size: 0.7rem;
+    color: rgba(200, 215, 255, 0.28);
+    font-variant-numeric: tabular-nums;
+    letter-spacing: 0.06em;
+    white-space: nowrap;
+  }
+  
+  /* ── Responsive ── */
+  @media (max-width: 768px) {
+    .disco-track {
+      grid-template-columns: 1fr;
+      gap: 1.1rem;
+      padding: 1.4rem 0;
+    }
+  
+    .disco-track__desc { max-width: none; }
+  
+    .disco-track__player-wrap { gap: 0.5rem; }
+  }
+  
+  @media (max-width: 480px) {
+    .disco-filters { gap: 0.375rem; }
+    .disco-filter  { padding: 0.4rem 1rem; font-size: 0.75rem; }
+    .disco-player  { padding: 0.75rem 1rem; gap: 0.75rem; }
+    .disco-player__btn { width: 36px; height: 36px; }
+    .disco-track__title { font-size: 1.25rem; }
+  }

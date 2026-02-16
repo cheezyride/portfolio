@@ -1,0 +1,24 @@
+/* ==========================================================================
+   Theme: Slate — cool neutrals + soft blue accent
+   Load after main.css. Set <html data-theme="slate"> to apply.
+   ========================================================================== */
+
+html[data-theme="slate"] {
+  --color-bg: #F2F3F5;
+  --color-bg-elevated: #FAFBFC;
+  --color-surface: #E4E6EA;
+  --color-text: #1C1E22;
+  --color-text-muted: #5C6068;
+  --color-text-soft: #8E9299;
+  --color-accent: #5B7C99;
+  --color-accent-soft: rgba(91, 124, 153, 0.14);
+  --color-border: rgba(28, 30, 34, 0.08);
+}
+
+html[data-theme="slate"] .nav.is-scrolled {
+  background: rgba(242, 243, 245, 0.92);
+}
+
+html[data-theme="slate"] .contact {
+  background: var(--color-text);
+}

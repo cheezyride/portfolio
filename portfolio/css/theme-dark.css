@@ -1,0 +1,52 @@
+/* ==========================================================================
+   Theme: Dark — dark background, light text, warm accent
+   Load after main.css. Set <html data-theme="dark"> to apply.
+   ========================================================================== */
+
+html[data-theme="dark"] {
+  --color-bg: #1A1B1E;
+  --color-bg-elevated: #222326;
+  --color-surface: #2C2D31;
+  --color-text: #F0EFEC;
+  --color-text-muted: #A8A7A4;
+  --color-text-soft: #6E6D6A;
+  --color-accent: #C4A77D;
+  --color-accent-soft: rgba(196, 167, 125, 0.18);
+  --color-border: rgba(240, 239, 236, 0.08);
+}
+
+html[data-theme="dark"] .nav.is-scrolled {
+  background: rgba(26, 27, 30, 0.92);
+}
+
+html[data-theme="dark"] .nav__links a {
+  color: var(--color-text-muted);
+}
+html[data-theme="dark"] .nav__links a:hover {
+  color: var(--color-text);
+}
+
+html[data-theme="dark"] .contact {
+  background: var(--color-surface);
+  color: var(--color-text);
+}
+html[data-theme="dark"] .contact .section__label {
+  color: var(--color-text-soft);
+}
+html[data-theme="dark"] .contact .btn--primary {
+  background: var(--color-accent);
+  color: var(--color-text);
+}
+html[data-theme="dark"] .contact .btn--primary:hover {
+  background: var(--color-text);
+  color: var(--color-bg);
+}
+
+html[data-theme="dark"] .footer {
+  border-top-color: var(--color-border);
+  background: var(--color-bg);
+}
+
+html[data-theme="dark"] .nav__toggle span {
+  background: var(--color-text);
+}
